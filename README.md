@@ -99,6 +99,29 @@ PET queda corriendo en segundo plano, sin consola, con arranque simple para
 el personal del sitio. La instalación a medida es parte del producto: es lo
 que hace que el sistema rinda en tu ingreso y no solo en el nuestro.
 
+## Adaptable a tu operación
+
+Y no solo se calibra la instalación: el software también se adapta a la
+necesidad y la utilidad de cada cliente. Cada estacionamiento trabaja
+distinto, así que dentro de la instalación se ajusta a pedido, por ejemplo:
+
+- **Qué se registra y qué no:** solo ingresos por la barrera, o también
+  otros movimientos que a tu operación le sirva tener registrados.
+- **Tiempos de retención:** cuánto tiempo se guardan registros y fotos antes
+  del borrado automático, según tu necesidad de consulta y tu política de
+  datos.
+- **Exportación a tu manera:** el formato y los datos que necesites para
+  cruzar los ingresos con tu administración o tu sistema de tickets.
+- **Alertas y flujo de trabajo:** avisos ante ingresos marcados o situaciones
+  que tu personal tenga que revisar, integrados a cómo ya trabajan en el
+  sitio.
+- **Pantallas y permisos según el personal:** qué ve y qué puede hacer cada
+  rol, para que el panel sea simple para quien lo usa todos los días.
+
+La idea es simple: PET se adapta a tu operación, no al revés. Lo que tu
+sitio necesite y el sistema base no traiga, se evalúa y se adapta como parte
+de la instalación.
+
 ## Preguntas frecuentes
 
 **¿Lee motos?** Sí: las detecta por formato de patente y las registra como
@@ -128,11 +151,12 @@ Stack: Python · FastAPI · OpenCV · OCR de patentes · SQLite
 
 PET es un producto comercial, con dos formas de conseguirlo:
 
-- **Compra del producto**, con instalación a medida incluida: el código no es
-  público y se entrega con la compra.
+- **Compra del producto**, con instalación a medida y adaptación del
+  software a tu operación incluidas: el código no es público y se entrega
+  con la compra.
 - **Contratación de la instalación y puesta a punto** en tu sitio, si ya
   tenés cámaras Dahua o Hikvision instaladas y querés el sistema calibrado
-  sobre tu ingreso.
+  y adaptado sobre tu ingreso.
 
 **Pedí una demo en tu sitio:** atenciafab@gmail.com
 
