@@ -8,7 +8,7 @@ sitio: sin nube, sin hardware adicional y sin depender de internet.
 
 [![Video demo: ingreso real en un sitio en producción, patentes difuminadas por privacidad](activos/poster-video.jpg)](activos/pet-demo.mp4)
 
-▶ **[Ver el video demo (53 segundos)](activos/pet-demo.mp4)** — ingresos reales
+▶ **[Ver el video demo (35 segundos)](activos/pet-demo.mp4)** — ingresos reales
 de día y de noche grabados en un sitio en producción. Las patentes están
 difuminadas por privacidad; los datos del panel son de demostración.
 
