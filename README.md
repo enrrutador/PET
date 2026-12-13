@@ -163,3 +163,5 @@ PET es un producto comercial, con dos formas de conseguirlo:
 ## Licencia
 
 Propietaria. Todos los derechos reservados.
+
+<sub>Componentes de código abierto: fast-plate-ocr y open-image-models (MIT, © ankandrew).</sub>
