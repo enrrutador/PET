@@ -56,12 +56,13 @@ obtener mayor eficiencia en las condiciones que de verdad aparecen en un
 ingreso: luz cambiante a lo largo del día, noche con las luces del vehículo
 encendidas, lluvia y patentes sucias o gastadas.
 
-Ese ajuste en sitio es parte de cada instalación: la zona de ingreso y la
-lectura se calibran sobre tu barrera y tus cámaras, no sobre valores de
-fábrica. Y cuando una lectura no es segura, el sistema lo dice: la votación
-entre las lecturas de la pasada decide el registro, y donde no hay acuerdo el
-panel marca «?» en rojo en vez de inventar un carácter. Preferimos un registro
-honesto con foto de evidencia antes que una patente adivinada.
+Por eso cada instalación es a medida: la zona de ingreso y la lectura se
+calibran sobre tu barrera, tus cámaras y tus vehículos, no sobre valores de
+fábrica. Ese trabajo en sitio es justamente para que las lecturas inciertas
+sean la excepción y no la norma. Y si aun así una pasada no cierra, el
+sistema no adivina: la votación entre lecturas decide el registro, y donde no
+hay acuerdo el panel marca «?» en rojo con la foto del vehículo como
+evidencia. Es un respaldo honesto, no el funcionamiento esperado.
 
 ## Requisitos
 
@@ -78,12 +79,25 @@ honesto con foto de evidencia antes que una patente adivinada.
   (DPAPI de Windows) y nunca viajan a la nube.
 - El panel es local: los datos de ingresos no salen del sitio.
 
-## Instalación y puesta a punto
+## Instalación a medida
 
-La instalación incluye relevamiento de cámaras, configuración de la zona de
-ingreso por cámara, ajuste de lectura sobre el ingreso real y capacitación de
-uso del panel. PET queda corriendo en segundo plano, sin consola, con arranque
-simple para el personal del sitio.
+PET no es un programa genérico que se instala y listo. Cada estacionamiento
+tiene su barrera, su luz, sus cámaras y su flujo de vehículos, y la
+instalación se adapta a eso:
+
+1. **Relevamiento del ingreso:** cámaras existentes, ángulos, iluminación de
+   día y de noche, y por dónde entran realmente los vehículos.
+2. **Calibración en sitio:** zona de ingreso y lectura ajustadas sobre tu
+   barrera y tus cámaras, con vehículos reales de tu sitio, hasta que el
+   registro salga limpio en las condiciones de todos los días.
+3. **Capacitación del personal:** uso del panel, búsqueda por patente y qué
+   hacer ante un registro marcado.
+4. **Puesta a punto posterior:** revisión con los primeros días de registros
+   reales y reajuste fino si el sitio lo pide.
+
+PET queda corriendo en segundo plano, sin consola, con arranque simple para
+el personal del sitio. La instalación a medida es parte del producto: es lo
+que hace que el sistema rinda en tu ingreso y no solo en el nuestro.
 
 ## Preguntas frecuentes
 
@@ -112,9 +126,13 @@ Stack: Python · FastAPI · OpenCV · OCR de patentes · SQLite
 
 ## Cómo se consigue
 
-PET es un producto comercial: el código no es público y se entrega con la
-compra e instalación. También ofrezco instalación y puesta a punto en sitios
-con cámaras Dahua o Hikvision ya instaladas.
+PET es un producto comercial, con dos formas de conseguirlo:
+
+- **Compra del producto**, con instalación a medida incluida: el código no es
+  público y se entrega con la compra.
+- **Contratación de la instalación y puesta a punto** en tu sitio, si ya
+  tenés cámaras Dahua o Hikvision instaladas y querés el sistema calibrado
+  sobre tu ingreso.
 
 **Pedí una demo en tu sitio:** atenciafab@gmail.com
 
