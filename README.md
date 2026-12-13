@@ -6,9 +6,11 @@ PET detecta los vehículos que ingresan por la barrera, lee la patente y guarda
 el registro con hora exacta y foto del vehículo. Corre en una sola PC del
 sitio: sin nube, sin hardware adicional y sin depender de internet.
 
-[![Video demo: ingreso real en un sitio en producción, patentes difuminadas por privacidad](activos/poster-video.jpg)](activos/pet-demo.mp4)
+<video controls preload="metadata" poster="activos/poster-video.jpg" src="https://raw.githubusercontent.com/enrrutador/PET/main/activos/pet-demo.mp4" width="100%"></video>
 
-▶ **[Ver el video demo (35 segundos)](activos/pet-demo.mp4)** — ingresos reales
+[![Video demo: ingreso real en un sitio en producción, patentes difuminadas por privacidad](activos/poster-video.jpg)](https://github.com/enrrutador/PET/raw/main/activos/pet-demo.mp4)
+
+▶ **[Ver el video demo (35 segundos)](https://github.com/enrrutador/PET/raw/main/activos/pet-demo.mp4)** — ingresos reales
 de día y de noche grabados en un sitio en producción. Las patentes están
 difuminadas por privacidad; los datos del panel son de demostración.
 
