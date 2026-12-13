@@ -48,16 +48,20 @@ Búsqueda por patente para saber por dónde ingresó un vehículo y a qué hora:
 
 ![Últimos registros en PET](activos/captura-ultimos-registros.jpg)
 
-## Números medidos
+## Ajustado en un estacionamiento real
 
-Cifras de bancos de prueba con video y recortes reales, no estimaciones:
+PET no se desarrolló en un laboratorio: fue ajustado y entrenado en un
+estacionamiento real en producción, registrando ingresos todos los días, para
+obtener mayor eficiencia en las condiciones que de verdad aparecen en un
+ingreso: luz cambiante a lo largo del día, noche con las luces del vehículo
+encendidas, lluvia y patentes sucias o gastadas.
 
-| Medición | Resultado |
-|---|---|
-| Banco de 7 videos reales de ingreso | 9 de 11 patentes exactas; el resto parciales con «?» marcado, sin inventar caracteres |
-| Registros fantasma en ese banco | 0 en 286 cuadros analizados (detector con zona de ingreso) |
-| OCR por recorte individual (171 recortes reales) | 71,9 % exactos; la votación entre las lecturas de la pasada decide el registro final |
-| Cierre de pasada | Se decide al juntar 5 lecturas exactas idénticas |
+Ese ajuste en sitio es parte de cada instalación: la zona de ingreso y la
+lectura se calibran sobre tu barrera y tus cámaras, no sobre valores de
+fábrica. Y cuando una lectura no es segura, el sistema lo dice: la votación
+entre las lecturas de la pasada decide el registro, y donde no hay acuerdo el
+panel marca «?» en rojo en vez de inventar un carácter. Preferimos un registro
+honesto con foto de evidencia antes que una patente adivinada.
 
 ## Requisitos
 
